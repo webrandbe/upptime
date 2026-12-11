@@ -4,11 +4,11 @@
     "url": "https://www.it1.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.it1.be.ico",
     "slug": "it-1",
-    "status": "up",
+    "status": "down",
     "uptime": "99.69%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.18%",
-    "uptimeMonth": "98.69%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "95.13%",
+    "uptimeMonth": "98.68%",
     "uptimeYear": "99.29%",
     "time": 2567,
     "timeDay": 1899,
@@ -16,7 +16,7 @@
     "timeMonth": 3094,
     "timeYear": 2803,
     "dailyMinutesDown": {
-      "2026-06-13": 75,
+      "2026-06-13": 44,
       "2026-06-14": 240,
       "2026-06-15": 261,
       "2026-06-17": 263,
@@ -76,7 +76,8 @@
       "2026-11-22": 14,
       "2026-11-29": 6,
       "2026-11-30": 11,
-      "2026-12-08": 486
+      "2026-12-08": 486,
+      "2026-12-11": 5
     }
   },
   {
@@ -232,19 +233,18 @@
     "url": "https://dashboard.mijngroeiplan.be/",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.mijngroeiplan.be.ico",
     "slug": "mijn-groeiplan-app",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.84%",
     "uptimeYear": "99.54%",
-    "time": 1787,
+    "time": 1788,
     "timeDay": 1635,
     "timeWeek": 2027,
     "timeMonth": 1843,
     "timeYear": 1806,
     "dailyMinutesDown": {
-      "2026-06-09": 1,
       "2026-06-10": 139,
       "2026-06-11": 158,
       "2026-06-12": 1,
@@ -302,7 +302,8 @@
       "2026-11-20": 9,
       "2026-11-22": 8,
       "2026-11-29": 1,
-      "2026-11-30": 11
+      "2026-11-30": 11,
+      "2026-12-11": 0
     }
   }
 ]
