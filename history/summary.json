@@ -4,17 +4,17 @@
     "url": "https://www.it1.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.it1.be.ico",
     "slug": "it-1",
-    "status": "down",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "87.09%",
-    "uptimeWeek": "94.19%",
-    "uptimeMonth": "97.46%",
+    "uptimeDay": "86.63%",
+    "uptimeWeek": "94.12%",
+    "uptimeMonth": "97.44%",
     "uptimeYear": "99.68%",
-    "time": 2715,
-    "timeDay": 2494,
-    "timeWeek": 3754,
-    "timeMonth": 3573,
-    "timeYear": 2916,
+    "time": 2716,
+    "timeDay": 2499,
+    "timeWeek": 3738,
+    "timeMonth": 3564,
+    "timeYear": 2915,
     "dailyMinutesDown": {
       "2026-09-06": 51,
       "2026-09-08": 18,
@@ -44,7 +44,7 @@
       "2026-12-18": 12,
       "2026-12-19": 190,
       "2026-12-20": 186,
-      "2026-12-21": 182
+      "2026-12-21": 189
     }
   },
   {
