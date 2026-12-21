@@ -1,7 +1,7 @@
 url: https://dashboard.mijngroeiplan.be/
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-21T11:53:23.285Z
+status: up
+code: 200
+responseTime: 1696
+lastUpdated: 2026-12-21T12:16:47.130Z
 startTime: 2024-09-06T00:23:38.718Z
 generator: Upptime <https://github.com/upptime/upptime>
