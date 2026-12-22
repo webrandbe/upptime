@@ -4,19 +4,18 @@
     "url": "https://www.it1.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.it1.be.ico",
     "slug": "it-1",
-    "status": "up",
+    "status": "down",
     "uptime": "99.88%",
-    "uptimeDay": "82.76%",
-    "uptimeWeek": "91.79%",
+    "uptimeDay": "82.71%",
+    "uptimeWeek": "91.78%",
     "uptimeMonth": "96.92%",
     "uptimeYear": "99.73%",
-    "time": 2893,
+    "time": 2895,
     "timeDay": 7571,
     "timeWeek": 4722,
     "timeMonth": 4380,
     "timeYear": 3046,
     "dailyMinutesDown": {
-      "2026-11-09": 3,
       "2026-11-13": 3,
       "2026-11-15": 7,
       "2026-11-18": 6,
@@ -32,7 +31,7 @@
       "2026-12-19": 190,
       "2026-12-20": 186,
       "2026-12-21": 228,
-      "2026-12-22": 204
+      "2026-12-22": 205
     }
   },
   {
@@ -40,19 +39,18 @@
     "url": "https://www.webrand.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.webrand.be.ico",
     "slug": "webrand",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "84.40%",
+    "uptimeDay": "84.37%",
     "uptimeWeek": "92.28%",
     "uptimeMonth": "98.20%",
     "uptimeYear": "99.25%",
-    "time": 971,
-    "timeDay": 678,
-    "timeWeek": 555,
+    "time": 970,
+    "timeDay": 673,
+    "timeWeek": 554,
     "timeMonth": 575,
     "timeYear": 958,
     "dailyMinutesDown": {
-      "2026-09-06": 6,
       "2026-09-08": 13,
       "2026-09-11": 10,
       "2026-09-15": 613,
@@ -74,7 +72,7 @@
       "2026-12-19": 172,
       "2026-12-20": 171,
       "2026-12-21": 200,
-      "2026-12-22": 197
+      "2026-12-22": 198
     }
   },
   {
@@ -150,9 +148,9 @@
     "url": "https://dashboard.mijngroeiplan.be/",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.mijngroeiplan.be.ico",
     "slug": "mijn-groeiplan-app",
-    "status": "up",
+    "status": "down",
     "uptime": "99.91%",
-    "uptimeDay": "84.68%",
+    "uptimeDay": "84.65%",
     "uptimeWeek": "92.53%",
     "uptimeMonth": "98.25%",
     "uptimeYear": "99.80%",
@@ -162,7 +160,6 @@
     "timeMonth": 1727,
     "timeYear": 1798,
     "dailyMinutesDown": {
-      "2026-09-22": 1,
       "2026-10-15": 7,
       "2026-10-21": 203,
       "2026-10-27": 16,
