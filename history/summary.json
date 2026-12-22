@@ -4,17 +4,17 @@
     "url": "https://www.it1.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.it1.be.ico",
     "slug": "it-1",
-    "status": "down",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "80.68%",
-    "uptimeWeek": "91.03%",
-    "uptimeMonth": "96.75%",
+    "uptimeDay": "79.86%",
+    "uptimeWeek": "90.91%",
+    "uptimeMonth": "96.72%",
     "uptimeYear": "99.73%",
-    "time": 2854,
-    "timeDay": 8304,
-    "timeWeek": 5384,
-    "timeMonth": 4911,
-    "timeYear": 3138,
+    "time": 2878,
+    "timeDay": 9210,
+    "timeWeek": 5624,
+    "timeMonth": 5083,
+    "timeYear": 3167,
     "dailyMinutesDown": {
       "2026-11-29": 6,
       "2026-11-30": 11,
@@ -26,7 +26,7 @@
       "2026-12-19": 190,
       "2026-12-20": 186,
       "2026-12-21": 228,
-      "2026-12-22": 281
+      "2026-12-22": 293
     }
   },
   {
@@ -34,14 +34,14 @@
     "url": "https://www.webrand.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.webrand.be.ico",
     "slug": "webrand",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "82.10%",
-    "uptimeWeek": "91.70%",
-    "uptimeMonth": "98.06%",
-    "uptimeYear": "99.80%",
+    "uptimeDay": "81.28%",
+    "uptimeWeek": "91.58%",
+    "uptimeMonth": "98.04%",
+    "uptimeYear": "99.79%",
     "time": 964,
-    "timeDay": 669,
+    "timeDay": 664,
     "timeWeek": 558,
     "timeMonth": 576,
     "timeYear": 952,
@@ -60,7 +60,7 @@
       "2026-12-19": 172,
       "2026-12-20": 171,
       "2026-12-21": 200,
-      "2026-12-22": 256
+      "2026-12-22": 267
     }
   },
   {
@@ -74,11 +74,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.28%",
-    "time": 1002,
-    "timeDay": 207,
-    "timeWeek": 802,
-    "timeMonth": 621,
-    "timeYear": 980,
+    "time": 1001,
+    "timeDay": 285,
+    "timeWeek": 795,
+    "timeMonth": 624,
+    "timeYear": 979,
     "dailyMinutesDown": {
       "2026-05-31": 95,
       "2026-06-01": 146,
@@ -136,16 +136,16 @@
     "url": "https://dashboard.mijngroeiplan.be/",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.mijngroeiplan.be.ico",
     "slug": "mijn-groeiplan-app",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "82.45%",
-    "uptimeWeek": "91.96%",
-    "uptimeMonth": "98.12%",
+    "uptimeDay": "81.64%",
+    "uptimeWeek": "91.85%",
+    "uptimeMonth": "98.09%",
     "uptimeYear": "99.84%",
-    "time": 1774,
-    "timeDay": 1795,
-    "timeWeek": 1700,
-    "timeMonth": 1728,
+    "time": 1775,
+    "timeDay": 1794,
+    "timeWeek": 1706,
+    "timeMonth": 1729,
     "timeYear": 1798,
     "dailyMinutesDown": {
       "2026-11-20": 9,
@@ -159,7 +159,7 @@
       "2026-12-19": 168,
       "2026-12-20": 160,
       "2026-12-21": 194,
-      "2026-12-22": 251
+      "2026-12-22": 263
     }
   }
 ]
