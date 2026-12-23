@@ -4,23 +4,23 @@
     "url": "https://www.it1.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.it1.be.ico",
     "slug": "it-1",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "80.66%",
-    "uptimeWeek": "90.43%",
-    "uptimeMonth": "97.80%",
+    "uptimeDay": "80.39%",
+    "uptimeWeek": "90.37%",
+    "uptimeMonth": "97.78%",
     "uptimeYear": "99.82%",
     "time": 3047,
-    "timeDay": 7528,
-    "timeWeek": 5795,
-    "timeMonth": 5311,
-    "timeYear": 3262,
+    "timeDay": 7373,
+    "timeWeek": 5769,
+    "timeMonth": 5292,
+    "timeYear": 3261,
     "dailyMinutesDown": {
       "2026-12-19": 47,
       "2026-12-20": 186,
       "2026-12-21": 228,
       "2026-12-22": 300,
-      "2026-12-23": 216
+      "2026-12-23": 222
     }
   },
   {
@@ -28,14 +28,14 @@
     "url": "https://www.webrand.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.webrand.be.ico",
     "slug": "webrand",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "83.05%",
-    "uptimeWeek": "90.84%",
-    "uptimeMonth": "97.89%",
+    "uptimeDay": "82.77%",
+    "uptimeWeek": "90.78%",
+    "uptimeMonth": "97.88%",
     "uptimeYear": "99.82%",
     "time": 947,
-    "timeDay": 534,
+    "timeDay": 535,
     "timeWeek": 550,
     "timeMonth": 566,
     "timeYear": 931,
@@ -44,7 +44,7 @@
       "2026-12-20": 171,
       "2026-12-21": 200,
       "2026-12-22": 274,
-      "2026-12-23": 192
+      "2026-12-23": 198
     }
   },
   {
@@ -120,23 +120,23 @@
     "url": "https://dashboard.mijngroeiplan.be/",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.mijngroeiplan.be.ico",
     "slug": "mijn-groeiplan-app",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "84.11%",
-    "uptimeWeek": "91.18%",
-    "uptimeMonth": "97.97%",
+    "uptimeDay": "83.82%",
+    "uptimeWeek": "91.12%",
+    "uptimeMonth": "97.96%",
     "uptimeYear": "99.83%",
-    "time": 1751,
-    "timeDay": 1802,
-    "timeWeek": 1725,
-    "timeMonth": 1741,
-    "timeYear": 1798,
+    "time": 1753,
+    "timeDay": 1824,
+    "timeWeek": 1731,
+    "timeMonth": 1746,
+    "timeYear": 1799,
     "dailyMinutesDown": {
       "2026-12-19": 75,
       "2026-12-20": 160,
       "2026-12-21": 194,
       "2026-12-22": 270,
-      "2026-12-23": 178
+      "2026-12-23": 184
     }
   }
 ]
