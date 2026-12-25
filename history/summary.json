@@ -6,9 +6,9 @@
     "slug": "it-1",
     "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "85.56%",
-    "uptimeWeek": "90.53%",
-    "uptimeMonth": "97.82%",
+    "uptimeDay": "84.83%",
+    "uptimeWeek": "90.43%",
+    "uptimeMonth": "97.80%",
     "uptimeYear": "99.82%",
     "time": 2985,
     "timeDay": 2533,
@@ -20,7 +20,7 @@
       "2026-12-22": 300,
       "2026-12-23": 250,
       "2026-12-24": 228,
-      "2026-12-25": 60
+      "2026-12-25": 70
     }
   },
   {
@@ -28,14 +28,14 @@
     "url": "https://www.webrand.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.webrand.be.ico",
     "slug": "webrand",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "85.89%",
-    "uptimeWeek": "90.86%",
-    "uptimeMonth": "97.90%",
+    "uptimeDay": "85.19%",
+    "uptimeWeek": "90.76%",
+    "uptimeMonth": "97.87%",
     "uptimeYear": "99.82%",
-    "time": 917,
-    "timeDay": 497,
+    "time": 916,
+    "timeDay": 500,
     "timeWeek": 537,
     "timeMonth": 551,
     "timeYear": 902,
@@ -44,7 +44,7 @@
       "2026-12-22": 274,
       "2026-12-23": 224,
       "2026-12-24": 218,
-      "2026-12-25": 55
+      "2026-12-25": 65
     }
   },
   {
@@ -120,23 +120,23 @@
     "url": "https://dashboard.mijngroeiplan.be/",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.mijngroeiplan.be.ico",
     "slug": "mijn-groeiplan-app",
-    "status": "down",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "86.18%",
-    "uptimeWeek": "91.15%",
-    "uptimeMonth": "97.96%",
+    "uptimeDay": "85.47%",
+    "uptimeWeek": "91.04%",
+    "uptimeMonth": "97.94%",
     "uptimeYear": "99.83%",
-    "time": 1800,
-    "timeDay": 2352,
-    "timeWeek": 1876,
-    "timeMonth": 1855,
-    "timeYear": 1821,
+    "time": 1820,
+    "timeDay": 3120,
+    "timeWeek": 2000,
+    "timeMonth": 1959,
+    "timeYear": 1842,
     "dailyMinutesDown": {
       "2026-12-21": 136,
       "2026-12-22": 270,
       "2026-12-23": 209,
       "2026-12-24": 213,
-      "2026-12-25": 54
+      "2026-12-25": 65
     }
   }
 ]
