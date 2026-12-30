@@ -4,23 +4,23 @@
     "url": "https://www.it1.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.it1.be.ico",
     "slug": "it-1",
-    "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "83.09%",
-    "uptimeWeek": "89.97%",
-    "uptimeMonth": "97.69%",
-    "uptimeYear": "99.81%",
+    "status": "up",
+    "uptime": "99.91%",
+    "uptimeDay": "81.87%",
+    "uptimeWeek": "89.64%",
+    "uptimeMonth": "97.62%",
+    "uptimeYear": "99.80%",
     "time": 3336,
-    "timeDay": 5239,
-    "timeWeek": 5149,
-    "timeMonth": 5339,
-    "timeYear": 3570,
+    "timeDay": 5416,
+    "timeWeek": 5134,
+    "timeMonth": 5330,
+    "timeYear": 3569,
     "dailyMinutesDown": {
       "2026-12-26": 246,
       "2026-12-27": 243,
       "2026-12-28": 219,
       "2026-12-29": 161,
-      "2026-12-30": 163
+      "2026-12-30": 196
     }
   },
   {
@@ -28,23 +28,23 @@
     "url": "https://www.webrand.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.webrand.be.ico",
     "slug": "webrand",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "83.51%",
-    "uptimeWeek": "90.19%",
-    "uptimeMonth": "97.74%",
+    "uptimeDay": "82.27%",
+    "uptimeWeek": "89.86%",
+    "uptimeMonth": "97.67%",
     "uptimeYear": "99.81%",
     "time": 839,
-    "timeDay": 495,
-    "timeWeek": 489,
-    "timeMonth": 521,
+    "timeDay": 504,
+    "timeWeek": 490,
+    "timeMonth": 522,
     "timeYear": 824,
     "dailyMinutesDown": {
       "2026-12-26": 233,
       "2026-12-27": 226,
       "2026-12-28": 206,
       "2026-12-29": 151,
-      "2026-12-30": 159
+      "2026-12-30": 193
     }
   },
   {
@@ -120,15 +120,15 @@
     "url": "https://dashboard.mijngroeiplan.be/",
     "icon": "https://icons.duckduckgo.com/ip3/dashboard.mijngroeiplan.be.ico",
     "slug": "mijn-groeiplan-app",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "83.76%",
-    "uptimeWeek": "90.36%",
-    "uptimeMonth": "97.78%",
-    "uptimeYear": "99.82%",
-    "time": 1841,
-    "timeDay": 1908,
-    "timeWeek": 2414,
+    "uptimeDay": "82.52%",
+    "uptimeWeek": "90.04%",
+    "uptimeMonth": "97.71%",
+    "uptimeYear": "99.81%",
+    "time": 1842,
+    "timeDay": 1850,
+    "timeWeek": 2411,
     "timeMonth": 2093,
     "timeYear": 1895,
     "dailyMinutesDown": {
@@ -136,7 +136,7 @@
       "2026-12-27": 220,
       "2026-12-28": 203,
       "2026-12-29": 148,
-      "2026-12-30": 156
+      "2026-12-30": 189
     }
   }
 ]
